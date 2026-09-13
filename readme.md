@@ -1,6 +1,5 @@
 - Hussain Ali Nooh
 
-- 973 3434 7825
 
 
 This is what I work on:
