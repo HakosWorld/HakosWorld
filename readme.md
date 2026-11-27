@@ -5,7 +5,7 @@ Full stack software engineer in Bahrain. I build financial systems at **Tanami C
 ### What I work on
 
 - **Tanami Capital:** redemptions, the NAV engine, AML transaction monitoring, stablecoin deposits and bank payouts. TypeScript, React, PostgreSQL, Go.
-- **[Thiqa](https://thiqa.bh):** AI receipt and warranty app in Arabic and English, live on the App Store and Google Play. Flutter, Go on Cloud Run, Gemini. First place in the Yusuf bin Ahmed Kanoo University Scientific Research Award 2025.
+- **[Thiqa](https://thiqa.bh):** AI receipt and warranty app in Arabic and English, live on the App Store and Google Play. Flutter, Go on Cloud Run, Gemini. First place, Yusuf bin Ahmed Kanoo University Scientific Research Award, 12th edition.
 
 ### Projects here
 
